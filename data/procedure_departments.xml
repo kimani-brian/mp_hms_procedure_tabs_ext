@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Three new departments. The fourth tab, General Procedures, is the existing
+         'procedure' department of mp_finance_insights_ext, renamed by the hook so
+         that no source type, invoice type or invoice list link is lost. -->
+    <data noupdate="1">
+        <record id="hms_department_dental_procedure" model="mp.hms.department">
+            <field name="name">Dental Procedure</field>
+            <field name="code">dental_procedure</field>
+            <field name="sequence">51</field>
+        </record>
+        <record id="hms_department_dermatology_procedure" model="mp.hms.department">
+            <field name="name">Dermatology / Aesthetic Procedure</field>
+            <field name="code">dermatology_procedure</field>
+            <field name="sequence">52</field>
+        </record>
+        <record id="hms_department_optical_procedure" model="mp.hms.department">
+            <field name="name">Optical Procedures</field>
+            <field name="code">optical_procedure</field>
+            <field name="sequence">53</field>
+        </record>
+    </data>
+</odoo>
